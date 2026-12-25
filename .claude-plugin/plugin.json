@@ -1,0 +1,7 @@
+{
+  "name": "ctx-sidebar",
+  "version": "0.3.0",
+  "description": "Claude Code 上下文侧栏：上下文用量、自动压缩阈值、缓存命中率与会话统计（中文界面、纯本地）",
+  "author": { "name": "xiaojiax-tech" },
+  "license": "MIT"
+}
